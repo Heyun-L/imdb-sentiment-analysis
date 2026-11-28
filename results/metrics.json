@@ -1,0 +1,72 @@
+{
+  "provenance": "Saved outputs from the original course experiments; no new Transformer training.",
+  "raw_dataset_sha256": "dfc447764f82be365fa9c2beef4e8df89d3919e3da95f5088004797d79695aa2",
+  "counts": {
+    "raw": 50000,
+    "duplicates_removed": 418,
+    "deduplicated": 49582,
+    "initial_training": 39665,
+    "transformer_fitting": 35698,
+    "validation": 3967,
+    "test": 9917
+  },
+  "naive_bayes_test": {
+    "accuracy": 0.8663910456791368,
+    "precision_macro": 0.8664509985531281,
+    "recall_macro": 0.8664171351720398,
+    "f1_macro": 0.8663896545116564,
+    "confusion_matrix": [
+      [
+        4312,
+        627
+      ],
+      [
+        698,
+        4280
+      ]
+    ]
+  },
+  "distilbert_validation": {
+    "reference": {
+      "eval_loss": 0.27247121930122375,
+      "eval_accuracy": 0.9100075623897151,
+      "eval_precision": 0.910065782182124,
+      "eval_recall": 0.910032011460479,
+      "eval_f1": 0.9100067389191486
+    },
+    "lower_learning_rate": {
+      "eval_loss": 0.2552025318145752,
+      "eval_accuracy": 0.9082430047895135,
+      "eval_precision": 0.9082457665461829,
+      "eval_recall": 0.9082378801773975,
+      "eval_f1": 0.9082408998871938
+    },
+    "higher_weight_decay": {
+      "eval_loss": 0.2724730372428894,
+      "eval_accuracy": 0.9100075623897151,
+      "eval_precision": 0.9100561621529012,
+      "eval_recall": 0.9100301051086164,
+      "eval_f1": 0.9100069905367538
+    }
+  },
+  "distilbert_test": {
+    "test_loss": 0.27549299597740173,
+    "test_accuracy": 0.9131793889281032,
+    "test_precision": 0.9133543941362792,
+    "test_recall": 0.9131403728134913,
+    "test_f1": 0.9131635344807413,
+    "test_runtime": 44.2713,
+    "test_samples_per_second": 224.005,
+    "test_steps_per_second": 28.009
+  },
+  "distilbert_confusion_matrix": [
+    [
+      4461,
+      478
+    ],
+    [
+      383,
+      4595
+    ]
+  ]
+}
